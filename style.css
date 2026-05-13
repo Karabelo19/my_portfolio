@@ -1,0 +1,36 @@
+body{
+    font-family: sans-serif;
+    background: grey;
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+}
+span{
+    color: blue;
+}
+header{
+    background-color: rgb(104, 38, 148);
+    color: #ffff;
+    padding: 20px;
+    text-align: center;
+}
+section{
+    padding: 20px;
+    margin: 10px auto;
+    max-width: 600px;
+    background: #ffff;
+    border-radius: 15px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.9);
+}
+h2{
+    color:rgb(32, 6, 56)
+}
+.about{
+    padding: 20px;
+
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background: #eee;
+}
